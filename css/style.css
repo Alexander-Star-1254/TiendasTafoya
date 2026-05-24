@@ -1,0 +1,83 @@
+body {
+    background-color: #f8f9fa;
+}
+.carousel-img{
+    height: 500px;
+    object-fit: cover;
+}
+@media (max-width: 768px){
+
+    .carousel-img{
+        height: 250px;
+    }
+
+}
+.card{
+    border: none;
+    border-radius: 15px;
+   overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+.bg {
+    background: linear-gradient(135deg, #000000, #00081f);
+}
+.am{
+    background: linear-gradient(135deg, #0d6efd, #6200ff);
+}
+.product{
+    height: 250px;
+    object-fit: cover;
+}
+.letter{
+    color: #03311e;
+    font-family: 'Arial', sans-serif;
+    background: #9efcc2;
+    
+}
+
+footer {
+    margin-top: 40px;
+}
+.banner{
+    background: linear-gradient(135deg, #b7d4ff, #bbfffc);
+    padding: 40px 20px;
+    border-radius: 20px;
+    margin-top: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.category-card{
+    background: white;
+    border-radius: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.category-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.category-card i{
+    font-size: 50px;
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.category-card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+.title-banner{
+    color: white;
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
